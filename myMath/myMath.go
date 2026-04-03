@@ -104,3 +104,12 @@ func Abs(n int) int {
 
 	return n
 }
+
+func Sum(arr []int) int {
+	res := 0
+	for _, v := range arr {
+		res += v
+	}
+	return res
+}
+
